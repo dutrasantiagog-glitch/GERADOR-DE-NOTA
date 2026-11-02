@@ -1,0 +1,6 @@
+{
+  "name": "DUDU LANCHES - Cardápio Digital e Gestão de Pedidos",
+  "description": "Aplicativo completo para a lanchonete DUDU LANCHES com cardápio digital, delivery, gestão de mesas e comandas, tela de cozinha (KDS) e painel de atendimento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
